@@ -1,6 +1,6 @@
 # futviral
 
-[![futviral — football radar](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![futviral — football radar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futviral/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ futviral makes, on its own, short videos (9:16) summing up what the 10 biggest f
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-futviral/
 
 ## The 10 channels
 
