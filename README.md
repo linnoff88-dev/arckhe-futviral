@@ -1,6 +1,6 @@
 # futviral
 
-[![futviral — radar de futebol](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futviral/guia/)
+[![futviral — radar de futebol](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futviral/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
