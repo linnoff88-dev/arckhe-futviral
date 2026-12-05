@@ -1,12 +1,12 @@
 # futviral
 
-[![futviral — radar de fútbol](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futviral/
+[![futviral — radar de fútbol](https://linnoff88-dev.github.io/arckhe-futviral/guia/)](https://linnoff88-dev.github.io/arckhe-futviral/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-futviral hace, solo, videos cortos (9:16) con el resumen de lo que dijeron los 10 mayores canales de fútbol de YouTube: Brasileirêo, fútbol europeo, mercado de fichajes, polémicas y negocios del fútbol. Mira los videos a través de la transcripción, separa los números y los hechos con la fuente de cada uno y arma un video con números grandes, sellos (RUMOR, NEGOCIANDO, FECHADO (cerrado), POLÊMICA (polémica)) y Nei comentando (avatar). El rumor se trata como rumor, ningún club tiene preferencia y las apuestas no entran. Funciona en una computadora con GPU, con la suscripción de Claude Code y de HeyGen. Es hermano de [advviral](https://github.com/linnoff88-dev/advviral), de [saudeviral](https://github.com/linnoff88-dev/saudeviral) y de [finviral](https://github.com/linnoff88-dev/finviral) (mismo motor, otro tema).
+futviral hace, solo, videos cortos (9:16) con el resumen de lo que dijeron los 10 mayores canales de fútbol de YouTube: Brasileirêo, fútbol europeo, mercado de fichajes, polémicas y negocios del fútbol. Mira los videos a través de la transcripción, separa los números y los hechos con la fuente de cada uno y arma un video con números grandes, sellos (RUMOR, NEGOCIANDO, FECHADO (cerrado), POLÊMICA (polémica)) y Nei comentando (avatar). El rumor se trata como rumor, ningún club tiene preferencia y las apuestas no entran. Funciona en una computadora con GPU, con la suscripción de Claude Code y de HeyGen. Es hermano de [advviral](https://github.com/linnoff88-dev/arckhe-advviral), de [saudeviral](https://github.com/linnoff88-dev/arckhe-saudeviral) y de [finviral](https://github.com/linnoff88-dev/arckhe-finviral) (mismo motor, otro tema).
 
 ## 📖 Guía de uso
 

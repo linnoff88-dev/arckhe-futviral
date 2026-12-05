@@ -1,12 +1,12 @@
 # futviral
 
-[![futviral — football radar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futviral/
+[![futviral — football radar](https://linnoff88-dev.github.io/arckhe-futviral/guia/)](https://linnoff88-dev.github.io/arckhe-futviral/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-futviral makes, on its own, short videos (9:16) summing up what the 10 biggest football channels on YouTube said: Brasileirêo, European football, the transfer market, controversies and the business of football. It watches the videos through their transcripts, pulls out the numbers and facts with the source of each one, and builds a video with big numbers, stamps (RUMOR, NEGOCIANDO, FECHADO, POLÊMICA — rumor, negotiating, done deal, controversy) and Nei commenting (avatar). A rumor is treated as a rumor, no club gets a side and betting is left out. It runs on a computer with a GPU, using the Claude Code and HeyGen subscriptions. It is a sibling of [advviral](https://github.com/linnoff88-dev/advviral), [saudeviral](https://github.com/linnoff88-dev/saudeviral) and [finviral](https://github.com/linnoff88-dev/finviral) (same engine, different topic).
+futviral makes, on its own, short videos (9:16) summing up what the 10 biggest football channels on YouTube said: Brasileirêo, European football, the transfer market, controversies and the business of football. It watches the videos through their transcripts, pulls out the numbers and facts with the source of each one, and builds a video with big numbers, stamps (RUMOR, NEGOCIANDO, FECHADO, POLÊMICA — rumor, negotiating, done deal, controversy) and Nei commenting (avatar). A rumor is treated as a rumor, no club gets a side and betting is left out. It runs on a computer with a GPU, using the Claude Code and HeyGen subscriptions. It is a sibling of [advviral](https://github.com/linnoff88-dev/arckhe-advviral), [saudeviral](https://github.com/linnoff88-dev/arckhe-saudeviral) and [finviral](https://github.com/linnoff88-dev/arckhe-finviral) (same engine, different topic).
 
 ## 📖 User guide
 
