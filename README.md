@@ -52,7 +52,7 @@ Agenda (`systemd/futviral-*.timer`, ligada em 26/10/2026): geração às 09:00 (
 - Sem torcer: tudo é atribuído a quem disse.
 - Sem aposta: nada de bet, odd ou palpite. O portão reprova.
 - Sem lance, gol, imagem de jogo ou escudo de clube (direito de transmissão).
-- Fala no tom do Nei, tratando por "você", com números por extenso. Fim: pergunta para comentar e CTA do https://linnoff88-dev.github.io/arckhe-futviral.
+- Fala no tom do Nei, tratando por "você", com números por extenso. Fim: pergunta para comentar e CTA do https://linnoff88-dev.github.io/arckhe-futviral/
 - HeyGen só pelo estúdio da assinatura. A oferta de troca de plano é sempre recusada.
 
 ## Licença
